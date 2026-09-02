@@ -1,12 +1,12 @@
 # Kabir Gupta
 
-**CS Honors student · GenAI engineer · Legal-IR researcher**
+**AI Developer Co-op @ CGI. Previously GenAI @ EY and legal IR research @ Hokkaido University.**
 
 I build retrieval and LLM systems — RAG pipelines, hybrid search, rerankers, agents — and I like knowing what's underneath them, down to fork-per-connection servers and inode tables in C.
 
 📍 B.Sc. Computer Science Honors @ **University of Alberta** (Dean's List, class of 2027), with an exchange year at **Cal Poly San Luis Obispo**.
 
-## Now
+## Previously
 
 - 🏗️ **Generative AI Engineer Intern @ EY** — building an LLM-based worker training & assessment agent for industrial manufacturing: a RAG pipeline over SOP and safety documentation (Python, FastAPI) that generates role-specific assessments, grades free-text answers, and surfaces skill gaps to supervisor dashboards.
 - 🔬 **Research Intern @ Hokkaido University, Knowledge Base Lab** — legal case retrieval for the COLIEE benchmark (details below).
@@ -26,7 +26,7 @@ Designing and benchmarking multi-stage prior-case retrieval pipelines over **1,8
 
 | Project | What it is |
 |---|---|
-| [AutoPhisher](https://github.com/ORNSTIL/AutoPhisher) | Phishing-simulation & security-awareness training platform (React + Flask). Multi-LLM email generation via OpenRouter with strict training-only guardrails. Built with a Cal Poly team. |
+| [AutoPhisher] | Phishing-simulation & security-awareness training platform (React + Flask). Multi-LLM email generation via OpenRouter with strict training-only guardrails. Built with a Cal Poly team. |
 | [langgraph-quiz-app](https://github.com/amkabir/langgraph-quiz-app) | Quiz platform on LangGraph agent graphs + Streamlit + SQLAlchemy, running fully local on Ollama — no cloud API keys. |
 | [Event Lottery System](https://github.com/CMPUT301F25-Cypher/cypher-events) | Android app for fair, lottery-based event registration — Firebase backend, QR check-in, organizer/entrant/admin roles. Team project, agile with CI. |
 | [multiprocess-http-server](https://github.com/amkabir/multiprocess-http-server) | HTTP server in C on raw POSIX sockets with a fork-per-connection process model. No frameworks. |
