@@ -4,14 +4,14 @@
 
 I build retrieval and LLM systems — RAG pipelines, hybrid search, rerankers, agents — and I like knowing what's underneath them, down to fork-per-connection servers and inode tables in C.
 
-📍 B.Sc. Computer Science Honors @ **University of Alberta** (Dean's List, class of 2027), with an exchange year at **Cal Poly San Luis Obispo**.
+B.Sc. Computer Science Honors @ **University of Alberta** (Dean's List, class of 2027), with an exchange year at **Cal Poly San Luis Obispo**.
 
 ## Experience
 
-- 💼 **AI Developer Co-op @ CGI** — currently working in applied AI and software development.
-- 🏗️ **Generative AI Engineer Intern @ EY** — built an LLM-based worker training & assessment agent for industrial manufacturing: a RAG pipeline over SOP and safety documentation (Python, FastAPI) that generates role-specific assessments, grades free-text answers, and surfaces skill gaps to supervisor dashboards.
-- 🔬 **Research Intern @ Hokkaido University, Knowledge Base Lab** — legal case retrieval for the COLIEE benchmark (details below).
-- 🎨 **Product Manager Intern @ Adobe** — designed a student-focused digital creativity platform with a six-person cross-functional team, developed a working front-end prototype, and presented it to senior leadership.
+- **AI Developer Co-op @ CGI** — currently working in applied AI and software development.
+- **Generative AI Engineer Intern @ EY** — built an LLM-based worker training & assessment agent for industrial manufacturing: a RAG pipeline over SOP and safety documentation (Python, FastAPI) that generates role-specific assessments, grades free-text answers, and surfaces skill gaps to supervisor dashboards.
+- **Research Intern @ Hokkaido University, Knowledge Base Lab** — legal case retrieval for the COLIEE benchmark (details below).
+- **Product Manager Intern @ Adobe** — designed a student-focused digital creativity platform with a six-person cross-functional team, developed a working front-end prototype, and presented it to senior leadership.
 
 ## Research: legal information retrieval (COLIEE)
 
