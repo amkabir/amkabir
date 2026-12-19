@@ -6,11 +6,12 @@ I build retrieval and LLM systems — RAG pipelines, hybrid search, rerankers, a
 
 📍 B.Sc. Computer Science Honors @ **University of Alberta** (Dean's List, class of 2027), with an exchange year at **Cal Poly San Luis Obispo**.
 
-## Previously
+## Experience
 
-- 🏗️ **Generative AI Engineer Intern @ EY** — building an LLM-based worker training & assessment agent for industrial manufacturing: a RAG pipeline over SOP and safety documentation (Python, FastAPI) that generates role-specific assessments, grades free-text answers, and surfaces skill gaps to supervisor dashboards.
+- 💼 **AI Developer Co-op @ CGI** — currently working in applied AI and software development.
+- 🏗️ **Generative AI Engineer Intern @ EY** — built an LLM-based worker training & assessment agent for industrial manufacturing: a RAG pipeline over SOP and safety documentation (Python, FastAPI) that generates role-specific assessments, grades free-text answers, and surfaces skill gaps to supervisor dashboards.
 - 🔬 **Research Intern @ Hokkaido University, Knowledge Base Lab** — legal case retrieval for the COLIEE benchmark (details below).
-- ⚖️ **Founder @ University of Alberta Startup Innovation Center** — an on-prem, privacy-first AI platform for compliance-heavy legal workflows: structured case-memory extraction (spaCy NER, semantic deduplication, Pydantic validation) and hybrid document + graph retrieval. Shaped by 10+ interviews with law firms.
+- 🎨 **Product Manager Intern @ Adobe** — designed a student-focused digital creativity platform with a six-person cross-functional team, developed a working front-end prototype, and presented it to senior leadership.
 
 ## Research: legal information retrieval (COLIEE)
 
@@ -32,7 +33,7 @@ Designing and benchmarking multi-stage prior-case retrieval pipelines over **1,8
 | [multiprocess-http-server](https://github.com/amkabir/multiprocess-http-server) | HTTP server in C on raw POSIX sockets with a fork-per-connection process model. No frameworks. |
 | [file-system-emulator](https://github.com/amkabir/file-system-emulator) | Unix-style file system emulator in C — inodes, directories, and file operations over a virtual disk. |
 
-## Previously
+## Additional experience & open source
 
 - **Software Developer Intern @ Interra Systems** — multi-product RAG documentation assistant for media QC/monitoring platforms: 1,000+ pages indexed into per-product FAISS knowledge bases, conversation-aware query rewriting, CrossEncoder reranking, a 4-criteria answer-verification agent, and an enterprise FastAPI + Vue.js stack with analytics that surface documentation gaps.
 - **Software Developer @ Ayodo Foundation** — privacy-preserving "Face Type" soft authentication: an OpenCV pipeline (YuNet detection, 68-point landmark fitting, canonical alignment, normalized geometry features) classifying faces into 12 coarse geometric categories instead of identifying individuals.
